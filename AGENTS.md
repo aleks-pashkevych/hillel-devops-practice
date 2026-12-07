@@ -31,4 +31,5 @@ When working with version control, follow these rules strictly:
 
 * **Branching Strategy:** Never commit directly to `main` or `master`. Always create a dedicated branch for each homework or feature using prefixes like `homework/lesson-01`, `feature/add-auth`, or `fix/typo`.
 * **Commit Messages:** Write clear, concise commit messages in English following the Conventional Commits format (`feat:`, `fix:`, `docs:`, `chore:`). Keep commits atomic (one logical change per commit).
+* **Repository Hygiene:** Always run `git status` and `git diff` before staging files. Never commit `.env` files, API keys, credentials, or dependency folders (`node_modules/`, `.venv/`).
 
