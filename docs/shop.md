@@ -22,11 +22,4 @@ and managing application.
 Користувач (браузер або curl) → web → api: transfers to api:8000 / і з запитом
 на /api/products sends request to DATABASE_URL
 
-## Що з'явиться далі
 
-що з shop станеться на заняттях 
-
-- 3–7: shop will get virtual machine, 
-- 8–9 shop will stert to work in container,
-- 10–14 - shop will get orcestration, architecture, loading control and sefety
-  enhancement
