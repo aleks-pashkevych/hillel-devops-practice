@@ -33,3 +33,8 @@ When working with version control, follow these rules strictly:
 * **Commit Messages:** Write clear, concise commit messages in English following the Conventional Commits format (`feat:`, `fix:`, `docs:`, `chore:`). Keep commits atomic (one logical change per commit).
 * **Repository Hygiene:** Always run `git status` and `git diff` before staging files. Never commit `.env` files, API keys, credentials, or dependency folders (`node_modules/`, `.venv/`).
 
+## Середовище
+- Ubuntu Server 26.04 LTS,
+    гіпервізор: KVM на x86_64, архітектура 7.3.8-300.fc45.x86_64.
+- Команди пропонуй для цієї VM, а не для мого ноутбука.
+- Перевірка ДЗ: make check усередині VM.
