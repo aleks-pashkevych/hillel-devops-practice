@@ -3,9 +3,9 @@
 
 |Що|Значення|
 |-|-|
-|Ім'я VM (hostname)|doofelshmits|
-|Мій комп'ютер (ОС і процесор)|Fedora Linux 45 (Workstation Edition)|
-|Гіпервізор і версія|Virt-manager|
+|Ім'я VM (hostname)|devops|
+|Мій комп'ютер (ОС і процесор)|Fedora Linux 45 (Workstation Edition) , Intel(R) Xeon(R) CPU E3-1505M v6 @ 3.00GHz|
+|Гіпервізор і версія|Virt-manager 5.1.0|
 |Драйвер / бекенд гіпервізора|kvm|
 |Гостьова ОС|Ubuntu 26.04.1 LTS|
 |Ядро (`uname -r`)|7.0.0-48-generic|
