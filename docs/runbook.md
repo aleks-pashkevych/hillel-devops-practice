@@ -1,17 +1,15 @@
-# Runbook: сервіси shop на VM devops
-
-<!-- Скопіюйте цей файл у docs/runbook.md і заповніть усі розділи реальними даними з вашої VM. -->
-
 ## Сервіси
 
-| Сервіс | Юніт | Користувач / група | Де логи | Примітки |
-|---|---|---|---|---|
-| `nginx` | TODO: шлях юніта (`systemctl cat nginx`) | TODO: master / worker (`ps -o user,cmd -C nginx`) | TODO: файли в `/var/log/nginx/` + journald | конфіг сайту: `/etc/nginx/sites-available/shop` |
-| `shop-status` | TODO: шлях юніта | TODO: `User` / `Group` | TODO: команда `journalctl` | скрипт `/usr/local/bin/shop-status` (оновлюємо вручну з репозиторію) |
+
+|Сервіс|Юніт|Користувач / група|Де логи|Примітки|
+|-|-|-|-|-|
+|`nginx`|/usr/lib/systemd/system/nginx.service|root     nginx: master process /usr/sbin/nginx -g daemon on; master_process on;|www-data nginx: worker process|www-data nginx: worker process|access.log  access.log.1  access.log.2.gz  access.log.3.gz  error.log  error.log.1  error.log.2.gz  error.log.3.gz|конфіг сайту: `/etc/nginx/sites-available/shop`|
+|`shop-status`|/etc/systemd/system/shop-status.service|root/root|www-data/www-data|`journalctl|grep shop-status`|||скрипт `/usr/local/bin/shop-status` (оновлюємо вручну з репозиторію)|
 
 ## Алгоритм діагностики, коли сервіс не працює
 
-TODO: запишіть своїми словами 6 кроків діагностики сервісу systemd (з розділу 4 конспекту).
+TODO: запишіть своїми словами 6 кроків діагностики сервісу systemd (з розділу 4
+конспекту).
 
 ## Інциденти
 
@@ -19,31 +17,31 @@ TODO: запишіть своїми словами 6 кроків діагнос
 
 - **Симптом:** TODO
 - **Діагностика (реальний вивід `systemctl status` / `journalctl`):**
-  ```text
-  TODO
-  ```
-- **Причина (хто підняв сервіс і чому):** TODO
-- **Виправлення:** TODO
 
+```text
+TODO
+**Причина (хто підняв сервіс і чому):** TODO
+**Виправлення:** TODO
+```
 ### Інцидент 2: опечатка в ExecStart (203/EXEC)
 
 - **Симптом:** TODO
 - **Діагностика (реальний вивід `systemctl status` / `journalctl` з `203/EXEC`):**
-  ```text
-  TODO
-  ```
-- **Причина:** TODO
-- **Виправлення:** TODO
 
+```text
+TODO
+**Причина:** TODO
+**Виправлення:** TODO
+```
 ### Інцидент 3: втрата права запису в /srv/shop/www
 
 - **Симптом (що бачить користувач сайту і `systemctl status`):** TODO
-- **Діагностика (реальний вивід `journalctl`, `namei -l`, `sudo -u shop test -w`):**
-  ```text
-  TODO
-  ```
-- **Причина:** TODO
-- **Виправлення та як не допустити знову:** TODO
+- **Діагностика (реальний вивід `journalctl`, `namei -l`, `sudo -u shop test -w`
+  ):**
 
-<!-- Завдання з зірочкою (опційно): додайте нижче розділ ## Hardening shop-status
-     із порівнянням systemd-analyze security shop-status до і після додаткових обмежень. -->
+```text
+TODO
+**Причина:** TODO
+**Виправлення та як не допустити знову:** TODOіз порівнянням systemd-analyze security shop-status до і після додаткових обмежень. -->
+  ```
+
