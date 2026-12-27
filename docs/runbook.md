@@ -48,7 +48,7 @@ Dec 27 10:56:04 devops systemd[1]: Stopped shop-status.service - shop status wri
 ```
 ### Інцидент 2: опечатка в ExecStart (203/EXEC)
 
-- **Симптом:** TODO
+- **Симптом:**
 - **Діагностика (реальний вивід `systemctl status` / `journalctl` з `203/EXEC`):**
 
 ```
