@@ -27,11 +27,6 @@ docs/process-review.md — розбір процесу команди
 (ProtectSystem=strict + ReadWritePaths); логи — journalctl -u shop-status.
 - Джерело правди юніта — lessons/04-linux-systemd/ у репозиторії;
 у /etc/systemd/system лише копія.
-- systemd: після правки юніта — sudo systemctl daemon-reload.
-- shop-status: працює від shop, пише лише в /srv/shop/www
-(ProtectSystem=strict + ReadWritePaths); логи — journalctl -u shop-status.
-- Джерело правди юніта — lessons/04-linux-systemd/ у репозиторії;
-у /etc/systemd/system лише копія.
 
 Створюючи PR з форку, GitHub за замовчуванням пропонує base-репозиторій nitrotol/hillel-devops-
 practice. Для ДЗ змініть base на свій форк: PR — усередині вашого репозиторію. Якщо випадково
